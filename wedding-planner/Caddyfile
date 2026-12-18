@@ -1,0 +1,6 @@
+# DOMAIN=planner.example.com  → automatic HTTPS (Let's Encrypt)
+# DOMAIN unset                → plain HTTP on port 80 (testing only: the password is NOT encrypted)
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy app:3000
+}

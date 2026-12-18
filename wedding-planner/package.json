@@ -1,0 +1,16 @@
+{
+  "name": "lets-get-married",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wedding seating and budget planner with server-side saving",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
